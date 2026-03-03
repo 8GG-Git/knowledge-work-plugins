@@ -1,0 +1,24 @@
+{
+  "mcpServers": {
+    "bettercallclaude-bge-search": {
+      "type": "http",
+      "url": "https://mcp.bettercallclaude.ch/bge-search/mcp"
+    },
+    "bettercallclaude-entscheidsuche": {
+      "type": "http",
+      "url": "https://mcp.bettercallclaude.ch/entscheidsuche/mcp"
+    },
+    "bettercallclaude-fedlex-sparql": {
+      "type": "http",
+      "url": "https://mcp.bettercallclaude.ch/fedlex-sparql/mcp"
+    },
+    "bettercallclaude-legal-citations": {
+      "type": "http",
+      "url": "https://mcp.bettercallclaude.ch/legal-citations/mcp"
+    },
+    "bettercallclaude-onlinekommentar": {
+      "type": "http",
+      "url": "https://mcp.bettercallclaude.ch/onlinekommentar/mcp"
+    }
+  }
+}
